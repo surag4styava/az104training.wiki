@@ -48,17 +48,13 @@ STYAVA features selected submissions
 Repeat every week.
 Consistency > intensity.
 
-What You Must Submit
+## What You Must Submit
 
-Your LinkedIn post must include:
-
-What you built (1–2 lines)
-
-Screenshot(s) or demo proof
-
-One key thing you learned
-
-Optional: GitHub repo link
+* Your LinkedIn post must include:
+* What you built (1–2 lines)
+* Screenshot(s) or demo proof
+* One key thing you learned
+* Optional: GitHub repo link
 
 Required hashtag: #styavadev
 
@@ -68,30 +64,22 @@ Who This Is For
 
 This challenge is for:
 
-Beginners learning Azure AI
-
-Students preparing for AI-900
-
-Developers exploring AI services
-
-Professionals who want visible proof of learning
+* Beginners learning Azure AI
+* Students preparing for AI-900
+* Developers exploring AI services
+* Professionals who want visible proof of learning
 
 This is not for:
 
-People looking only for certificates
+* People looking only for certificates
+* People who don’t want to post publicly
+* People who only watch and never build
 
-People who don’t want to post publicly
-
-People who only watch and never build
-
-Rules (Read Carefully)
+### Rules (Read Carefully)
 
 One task per week
-
 No deadline extensions
-
 Public submission is mandatory
-
 Output matters more than polish
 
 If you don’t build, you don’t progress
@@ -99,35 +87,28 @@ If you don’t build, you don’t progress
 These rules are intentional.
 They protect the quality of the community.
 
-What You Get
+### What You Get
 
-Real hands-on Azure AI experience
+* Real hands-on Azure AI experience
+* Public proof of learning on LinkedIn
+* Recognition from STYAVA
+* Momentum toward Azure AI Fundamentals (AI-900)
+* Priority access to advanced programs and sprints
 
-Public proof of learning on LinkedIn
-
-Recognition from STYAVA
-
-Momentum toward Azure AI Fundamentals (AI-900)
-
-Priority access to advanced programs and sprints
-
-No certificates.
+No certificates but get a change to win voucher of 30$.
 Your work is the certificate.
 
-Why STYAVA Runs This
+### Why STYAVA Runs This
 
 Most people “prepare” for certifications.
 Very few actually touch the platform consistently.
 
 This challenge exists to:
 
-Build real skills
-
-Build public confidence
-
-Build a habit of shipping
-
-That’s what creates real developers.
+* Build real skills
+* Build public confidence
+* Build a habit of shipping
+* That’s what creates real developers.
 
 Ready to Join?
 
